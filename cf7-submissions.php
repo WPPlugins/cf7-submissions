@@ -1,22 +1,22 @@
 <?php
 /**
- * Plugin Name: Submissions - Contact Form 7
+ * Plugin Name: CF7 Submissions
  * Description: Securely Store and Manage Contact Form 7 Submissions Hassle-Free
  * Plugin URI: https://pluggable.io/plugin/cf7-submissions
  * Author: Codexpert, Inc
  * Author URI: https://codexpert.io
- * Version: 0.9
+ * Version: 0.11
  * License: GPLv2 or later
  * License URI: http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  * Text Domain: cf7-submissions
  * Domain Path: /languages
  *
- * Submissions - Contact Form 7 is free software: you can redistribute it and/or modify
+ * CF7 Submissions is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or
  * any later version.
  *
- * Submissions - Contact Form 7 is distributed in the hope that it will be useful,
+ * CF7 Submissions is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
  * GNU General Public License for more details.
@@ -211,7 +211,7 @@ final class Plugin {
 		 * Executes on both the admin area and front area
 		 */
 		$submission = new App\Submission( $this->plugin );
-		$submission->action( 'wpcf7_before_send_mail', 'store' );
+		$submission->action( 'wpcf7_mail_sent', 'store' );
 		$submission->action( 'admin_init', 'delete' );
 		$submission->action( 'admin_init', 'read_unread' );
 		$submission->action( 'admin_init', 'bulk_action' );

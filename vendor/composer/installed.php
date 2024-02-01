@@ -27,7 +27,7 @@
             'aliases' => array(
                 0 => '9999999-dev',
             ),
-            'reference' => 'fe4285503ecceb74468118ad71390aeea803e6b9',
+            'reference' => '9cf0510126e305e6439afd1cba83f6add5a89d25',
             'dev_requirement' => false,
         ),
         'pluggable/marketing' => array(
@@ -38,7 +38,7 @@
             'aliases' => array(
                 0 => '9999999-dev',
             ),
-            'reference' => 'aea9b064c787bf4e8c0c874219e110027bfb2970',
+            'reference' => '0a114f7a318bdf8d3b0bddef0174cbd831c2ea6a',
             'dev_requirement' => false,
         ),
     ),
