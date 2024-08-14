@@ -21,10 +21,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 class Submission extends Base {
 
 	public $plugin;
-
 	public $db;
-
 	public $fs;
+	public $slug;
+	public $name;
+	public $version;
 
 	/**
 	 * Constructor function

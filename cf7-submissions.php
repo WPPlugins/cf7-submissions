@@ -5,7 +5,7 @@
  * Plugin URI: https://pluggable.io/plugin/cf7-submissions
  * Author: Codexpert, Inc
  * Author URI: https://codexpert.io
- * Version: 0.11
+ * Version: 0.12
  * License: GPLv2 or later
  * License URI: http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  * Text Domain: cf7-submissions
@@ -42,6 +42,8 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @author Codexpert <hi@codexpert.io>
  */
 final class Plugin {
+
+	public $plugin;
 	
 	/**
 	 * Plugin instance

@@ -1,11 +1,13 @@
 === CF7 Submissions – Securely Store Contact Form 7 Data and Attachments, Reply to the Sender and more ===
 Contributors: pluggable, codexpert, mukto90
 Donate link: https://pluggable.io/plugin/cf7-submissions
-Tags: contact form 7, CF7 Submissions, contact form 7 entries
-Requires at least: 5.0
-Tested up to: 6.4
-Stable tag: 0.11
+Tags: contact form, contact form 7, contact form 7 submissions, contact form 7 entries, contact form 7 messages
+Requires at least: 4.4
+Requires PHP: 7.0
+Tested up to: 6.6
+Stable tag: 0.12
 License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Securely Store and Manage CF7 Submissions Hassle-Free
 
@@ -82,18 +84,21 @@ If you delete a submission, all input data along with the attachment files will 
 
 == Changelog ==
 
-= 0.11 - 01.02.2024 =
-[fix] - Correct hook used to insert log
+= 0.12 — 13.08.2024 =
+- Compatibility tested with WordPress v6.6
 
-= 0.10 - 06.08.2023 =
-[imp] - Warning added for batch deletion
-[fix] - SQL error fixed in the database installer
-[imp] - Duplicate `install` method removed
-[fix] - Submissions count rendering fixed in the list
-[imp] - Package updated
-[fix] - Showing count for forms with no entries
+= 0.11 — 01.02.2024 =
+- [fix] Correct hook used to insert log
 
-= 0.9 - 01.07.2023 =
-* Initial release
+= 0.10 — 06.08.2023 =
+- [imp] Warning added for batch deletion
+- [fix] SQL error fixed in the database installer
+- [imp] Duplicate `install` method removed
+- [fix] Submissions count rendering fixed in the list
+- [imp] Package updated
+- [fix] Showing count for forms with no entries
+
+= 0.9 — 01.07.2023 =
+- Initial release
 
 == Upgrade Notice ==

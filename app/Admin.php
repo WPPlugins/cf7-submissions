@@ -21,10 +21,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 class Admin extends Base {
 
 	public $plugin;
-
 	public $db;
-
 	public $fs;
+	public $slug;
+	public $name;
+	public $server;
+	public $version;
+	public $admin_url;
 
 	/**
 	 * Constructor function
