@@ -63,6 +63,7 @@ class Helper {
 			wp_cache_add( "cf7sub_{$_args['post_type']}", $posts, 'cf7s', 3600 );
 		}
 
+		// Translators: %s is the post type to choose from (e.g., post, page, etc.).
 		$posts = $show_heading ? [ '' => sprintf( __( '- Choose a %s -', 'cf7s' ), $_args['post_type'] ) ] + $posts : $posts;
 
 		return apply_filters( 'cf7sub_get_posts', $posts, $_args );

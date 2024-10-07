@@ -5,7 +5,7 @@ Tags: contact form, contact form 7, contact form 7 submissions, contact form 7 e
 Requires at least: 4.4
 Requires PHP: 7.0
 Tested up to: 6.6
-Stable tag: 0.13
+Stable tag: 0.14
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -83,6 +83,9 @@ If you delete a submission, all input data along with the attachment files will 
 4. Contact form
 
 == Changelog ==
+
+= 0.14 — 07.10.2024 =
+- routine maintenance
 
 = 0.13 — 19.09.2024 =
 - routine maintenance

@@ -86,6 +86,7 @@ class Admin extends Base {
 	public function footer_text( $text ) {
 		if( get_current_screen()->parent_base != $this->slug ) return $text;
 
+		// Translators: %1$s is a heart symbol, %2$s is a URL to Codexpert, Inc.
 		return sprintf( esc_html__( 'Built with %1$s by the folks at <a href="%2$s" target="_blank">Codexpert, Inc</a>.' ), '&hearts;', 'https://codexpert.io' );
 	}
 
