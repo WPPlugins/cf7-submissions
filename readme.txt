@@ -5,7 +5,7 @@ Tags: contact form, contact form 7, contact form 7 submissions, contact form 7 e
 Requires at least: 4.4
 Requires PHP: 7.0
 Tested up to: 6.6
-Stable tag: 0.15
+Stable tag: 0.16
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,11 +47,9 @@ Never let important user responses slip through the cracks again. Get CF7 Submis
 
 == Installation ==
 
-
 1. Upload \`cf7-submissions\` to the \`/wp-content/plugins/\` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
 3. Find the `Submissions` submenu under `Contact` menu of Contact Form 7
-
 
 == Frequently Asked Questions ==
 
@@ -84,6 +82,9 @@ If you delete a submission, all input data along with the attachment files will 
 
 == Changelog ==
 
+= 0.16 — 05.11.2024 =
+- routine maintenance
+
 = 0.15 — 21.10.2024 =
 - routine maintenance
 
@@ -92,7 +93,6 @@ If you delete a submission, all input data along with the attachment files will 
 
 = 0.13 — 19.09.2024 =
 - routine maintenance
-- Compatibility tested with WordPress v6.6.2
 
 = 0.12 — 13.08.2024 =
 - Compatibility tested with WordPress v6.6
