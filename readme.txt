@@ -3,9 +3,9 @@ Contributors: pluggable, codexpert, mukto90
 Donate link: https://pluggable.io/plugin/cf7-submissions
 Tags: contact form, contact form 7, contact form 7 submissions, contact form 7 entries, contact form 7 messages
 Requires at least: 4.4
-Requires PHP: 7.0
 Tested up to: 6.7
-Stable tag: 0.17
+Stable tag: 0.18
+Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -110,28 +110,31 @@ If you delete a submission, all input data along with the attachment files will 
 
 == Changelog ==
 
-= 0.17 — 13.11.2024 =
+= v0.18 — 2024-11-28 =
+- Compatibility tested with WordPress v6.7.1
+
+= v0.17 — 2024-11-13 =
 - Compatibility tested with WordPress v6.7
 
-= 0.16 — 05.11.2024 =
+= v0.16 — 2024-11-05 =
 - Routine maintenance
 
-= 0.15 — 21.10.2024 =
+= v0.15 — 2024-10-21 =
 - Routine maintenance
 
-= 0.14 — 07.10.2024 =
+= v0.14 — 2024-10-07 =
 - Routine maintenance
 
-= 0.13 — 19.09.2024 =
+= v0.13 — 2024-09-19 =
 - Routine maintenance
 
-= 0.12 — 13.08.2024 =
+= v0.12 — 2024-08-13 =
 - Compatibility tested with WordPress v6.6
 
-= 0.11 — 01.02.2024 =
+= v0.11 — 2024-02-01 =
 - [fix] Correct hook used to insert log
 
-= 0.10 — 06.08.2023 =
+= v0.10 — 2023-08-06 =
 - [imp] Warning added for batch deletion
 - [fix] SQL error fixed in the database installer
 - [imp] Duplicate `install` method removed
@@ -139,7 +142,7 @@ If you delete a submission, all input data along with the attachment files will 
 - [imp] Package updated
 - [fix] Showing count for forms with no entries
 
-= 0.9 — 01.07.2023 =
+= v0.9 — 2023-07-01 =
 - Initial release
 
 == Upgrade Notice ==

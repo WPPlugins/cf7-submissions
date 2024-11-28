@@ -1,16 +1,20 @@
 <?php
 /**
- * Plugin Name: CF7 Submissions
- * Description: Securely Store and Manage Contact Form 7 Submissions Hassle-Free
- * Plugin URI: https://pluggable.io/plugin/cf7-submissions
- * Author: Codexpert, Inc
- * Author URI: https://codexpert.io
- * Version: 0.17
- * License: GPLv2 or later
- * License URI: http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
- * Text Domain: cf7-submissions
- * Domain Path: /languages
- *
+ * Plugin Name:			CF7 Submissions
+ * Plugin URI:			https://pluggable.io/plugin/cf7-submissions
+ * Description:			Securely Store and Manage Contact Form 7 Submissions Hassle-Free
+ * Version:				0.18
+ * Requires at least:	4.4
+ * Requires PHP:		7.0
+ * Author:				Codexpert, Inc
+ * Author URI:			https://codexpert.io
+ * License:				GPLv2 or later
+ * License URI:			http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+ * Text Domain:			cf7-submissions
+ * Domain Path:			/languages
+ */
+
+/**
  * CF7 Submissions is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or
@@ -156,7 +160,7 @@ final class Plugin {
 			 */
 			$admin = new App\Admin( $this->plugin );
 			$admin->action( 'admin_footer', 'modal' );
-			$admin->action( 'plugins_loaded', 'i18n' );
+			$admin->action( 'init', 'i18n' );
 			$admin->action( 'admin_enqueue_scripts', 'enqueue_scripts' );
 			$admin->filter( "plugin_action_links_contact-form-7/wp-contact-form-7.php", 'action_links' );
 			$admin->filter( "plugin_action_links_{$this->plugin['basename']}", 'action_links' );
